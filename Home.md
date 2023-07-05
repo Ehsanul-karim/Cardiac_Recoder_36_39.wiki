@@ -47,8 +47,8 @@ The Health Tracker app combines the perfect blend of functionality and aesthetic
 ##  &#x2B50; Pages
 
 ***
-* [UML Design Diagram](https://github.com/Ehsanul-karim)
-* [Mock Up Pages(https://github.com/Ehsanul-karim)
-* [JavaDoc](https://github.com/Ehsanul-karim)
-*  [Story Board Sequence](https://github.com/Ehsanul-karim)
-* [Project Video, UI test](https://github.com/Ehsanul-karim)
+* [UML Design Diagram](https://github.com/Ehsanul-karim/Cardiac_Recoder_36_39/wiki/UML-Design-Diagram)
+* [Mock Up Pages](https://github.com/Ehsanul-karim/Cardiac_Recoder_36_39/wiki/Mock-Up-Pages)
+* [JavaDoc](https://github.com/Ehsanul-karim/Cardiac_Recoder_36_39/wiki/JavaDoc)
+*  [Story Board Sequence](https://github.com/Ehsanul-karim/Cardiac_Recoder_36_39/wiki/Story-Board-Sequence)
+* [Project Video, UI test](https://github.com/Ehsanul-karim/Cardiac_Recoder_36_39/wiki/Project-Video,-UI-test)
