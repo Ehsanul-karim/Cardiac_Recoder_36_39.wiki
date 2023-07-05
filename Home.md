@@ -11,5 +11,4 @@ Here details about android application 'Cardiac_Recorder_36_39' can be found.
 |-----------|---------------|
 | Ehsanul Karim  | Habibur Rahman     |
 | Roll: 1907039| Roll: 1907036      |
-| Github Profile:  | Github Profile:        |
-
+| Github Profile: [Ehsan](https://github.com/Ehsanul-karim) | Github Profile: [Habib](https://github.com/webgeekhabib007)  |
