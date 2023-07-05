@@ -1,9 +1,9 @@
 # Welcome to the Cardiac_Recoder_36_39 wiki!
 
 ***
-Here details about android application 'Cardiac_Recorder_36_39' can be found.
+**Discover the brilliance of the android application 'Cardiac_Recorder_36_39'! Find all the intricate details here.**
 
-## Team Members 
+##  &#x2B50; Team Members 
 
 ***
 
@@ -13,7 +13,38 @@ Here details about android application 'Cardiac_Recorder_36_39' can be found.
 | Roll: 1907039| Roll: 1907036      |
 | Github Profile: [Ehsan](https://github.com/Ehsanul-karim) | Github Profile: [Habib](https://github.com/webgeekhabib007)  |
 
-## Pages
+##  &#x2B50; App Description 
+
+### Why HEALTH TRACKER is important?
+
+Health Tracker is an extraordinary companion that enhances your well-being in the following remarkable ways:
+
+- Empowers individuals to monitor their health conditions, such as heart disease, diabetes, pregnancy, mental health, and more, with ease and confidence.
+- Enables healthcare providers to remotely access and analyze patients' personal health records, fostering seamless communication and personalized care.
+- Facilitates diligent medication tracking, ensuring adherence to prescribed treatments for optimal health outcomes.
+
+### The App contains
+
+Every detail is thoughtfully crafted to offer an unparalleled user experience, featuring:
+
+- **Date measured** (in the format dd-mm-yyyy), so you can track your progress over time.
+- **Time measured** (in the format hh:mm), allowing you to record precise measurements effortlessly.
+- **Systolic pressure** (in mm Hg), providing essential insights into your cardiovascular health.
+- **Diastolic pressure** (in mm Hg), giving you a comprehensive understanding of your blood pressure levels.
+- **Heart rate** (in beats per minute), monitoring your vital signs for a holistic view of your well-being.
+- **Comment** (up to 20 characters), allowing you to add personalized notes for each measurement, ensuring comprehensive context.
+
+### Users can enjoy the following remarkable features
+
+- **Show a list of measurements**, elegantly presenting your health journey at a glance.
+- **Add a new measurement**, effortlessly capturing new data points and seamlessly expanding your health history.
+- **View and edit the details** of an existing measurement, empowering you to stay in control of your health information.
+- **Delete a measurement**, should you ever need to remove an entry from your records with ease.
+- **See unusual blood pressures highlighted or flagged**, enabling you to proactively identify and address any irregularities promptly.
+
+The Health Tracker app combines the perfect blend of functionality and aesthetics, providing an exquisite, intuitive, and visually stunning experience. It elevates your health monitoring to new heights, empowering you to lead a vibrant and wholesome life.
+
+##  &#x2B50; Pages
 
 ***
 * UML Design Diagram
