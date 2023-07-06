@@ -11,16 +11,25 @@
 
 ***
 
-## Add Record Page
+## ViewRecord Page
 
 ![3](https://github.com/Ehsanul-karim/Cardiac_Recoder_36_39/assets/60375625/1c0f0028-41e9-4bf0-8964-b2edc674399f)
 
 
 ***
 
-## Edit Record Page
+## Add Record Page
 
 ![4](https://github.com/Ehsanul-karim/Cardiac_Recoder_36_39/assets/60375625/e23901ac-a6fe-43e6-9b6e-bdb6c0a6e8f8)
 
 
 ***
+
+## Add Record Page
+
+![5](https://github.com/Ehsanul-karim/Cardiac_Recoder_36_39/assets/60375625/0c61e813-85fd-4bef-ad94-936ca02f71e6)
+
+
+
+***
+
